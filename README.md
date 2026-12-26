@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:38BDF8&height=200&section=header&text=SriRam%20Gandham&fontSize=54&fontColor=FFFFFF&fontAlignY=45&animation=fadeIn" width="100%" alt="SriRam Gandham Banner" />
+<img src="./banner.gif" width="100%" alt="SriRam Gandham Banner" />
 
 </div>
 
