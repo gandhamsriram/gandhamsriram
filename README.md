@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1E3A8A,100:0F172A&height=210&section=header&text=Gandham%20Sriram&fontSize=48&fontColor=F8FAFC&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20%26%20Backend%20Engineering%20%7C%20Cloud%20Technologies&descSize=17&descColor=93C5FD&descAlignY=62&animation=fadeIn" width="100%" alt="Gandham Sriram Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1E3A8A,100:0F172A&height=200&section=header&text=SriRam%20Gandham&fontSize=54&fontColor=F8FAFC&fontAlignY=45&animation=fadeIn" width="100%" alt="SriRam Gandham Banner" />
 
 <!-- Quick Social & Contact Links -->
 <p align="center">
@@ -16,27 +16,21 @@
   </a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/B.Tech_CSE-SRM_University_AP-1E3A8A?style=flat-square&labelColor=0F172A" alt="SRM University AP" />
-  <img src="https://img.shields.io/badge/Class_of-2027-1E3A8A?style=flat-square&labelColor=0F172A" alt="Class of 2027" />
-  <img src="https://img.shields.io/badge/CGPA-9.1_%2F_10-0284C7?style=flat-square&labelColor=0F172A" alt="CGPA 9.1/10" />
-</p>
-
 </div>
 
 ---
 
 ## About Me
 
-I am **Gandham Sriram**, a **B.Tech Computer Science and Engineering** student at **SRM University, Andhra Pradesh** (Class of **2027** | **CGPA: 9.1/10**), specializing in **Distributed & Cloud Computing**.
+I am **SriRam Gandham**, a **B.Tech Computer Science and Engineering** student at **SRM University, Andhra Pradesh** (Class of **2027** | **CGPA: 9.1/10**), specializing in **Distributed & Cloud Computing**.
 
-As a **Full Stack Developer**, I focus on building practical, scalable, real-world software across the entire stack—from responsive web interfaces and resilient REST/WebSocket APIs to AI-powered workflows and cloud-deployed systems. My core interests span **Artificial Intelligence**, **Full Stack Development**, **Backend Engineering**, and **Cloud Technologies**.
+As a **Full Stack Developer**, I am actively building and improving real-world full-stack applications—from responsive web interfaces and scalable backend APIs to AI-powered workflows and cloud-deployed systems. My core interests span **Artificial Intelligence**, **Full Stack Development**, **Backend Engineering**, and **Cloud Technologies**.
 
 ```text
 Education   : B.Tech in Computer Science & Engineering, SRM University AP (2023 – 2027)
 Academic    : 9.1 / 10 CGPA
 Focus Areas : Full Stack Development · AI / RAG Systems · Backend Architecture · Cloud
-Currently   : Building scalable AI-integrated web platforms & optimization tools
+Currently   : Building full-stack projects, developing AI-powered applications, and exploring scalable backend and cloud technologies.
 ```
 
 ---
