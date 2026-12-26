@@ -123,133 +123,143 @@ Developed **KnowledgeGPT**, a modern light-themed AI SaaS learning workspace uni
 
 ---
 
-## Featured Projects
+## ⭐ Main Projects
 
-### Flagship Engineering Projects
-
-#### 1. RiderGuard — Smart Two-Wheeler Rider Safety & Behavior Monitoring System
-[![GitHub Repo](https://img.shields.io/badge/Source_Code-1E3A8A?style=flat-square&logo=github&logoColor=white)](https://github.com/gandhamsriram/riderguard)
-![Stack](https://img.shields.io/badge/FastAPI_%7C_React_19_%7C_WebSockets_%7C_Scikit--learn-0F172A?style=flat-square&labelColor=1E293B)
-
-A full-stack telemetry analytics platform for analyzing two-wheeler ride data, scoring riding behavior, streaming live sensor telemetry, visualizing GPS routes, and exporting structured PDF safety reports.
-
-- **Hybrid AI/ML & Safety Scoring:** Combines weighted multi-axis rule-based kinematics (0–100 score) with a **Random Forest** classifier and **Isolation Forest** anomaly detector for harsh braking, abrupt turns, road impacts, and explainable risk assessments.
-- **Live Telemetry Monitor:** Real-time **WebSocket** dashboard with simulated riding scenarios, live waveforms, alert feeds, GPS route tracking, session persistence, and REST ingestion.
-- **Waveform Studio & Risk-Zone Mapping:** Interactive acceleration, gyroscope, and speed charts (`Chart.js`) paired with risk-colored **Leaflet** route maps and **DBSCAN** risk-zone clustering.
-- **Rider Intelligence & Reporting:** Includes safety history, accident evidence timelines, configurable geofences, multi-trip side-by-side comparison, and downloadable **ReportLab** PDF reports.
-
-**Tech Stack:** `Python` · `FastAPI` · `Uvicorn` · `WebSockets` · `Pandas` · `NumPy` · `Scikit-learn` · `ReportLab` · `SQLite (WAL)` · `React 19` · `Vite` · `Chart.js` · `Leaflet`
-
----
-
-#### 2. EchoVault — AI-Powered Personal Knowledge Management Platform
-[![GitHub Repo](https://img.shields.io/badge/Source_Code-1E3A8A?style=flat-square&logo=github&logoColor=white)](https://github.com/gandhamsriram/echovault)
-[![Live Demo](https://img.shields.io/badge/Live_Demo-0284C7?style=flat-square&logo=vercel&logoColor=white)](https://echovault-frontend-delta.vercel.app)
-![Stack](https://img.shields.io/badge/React_19_%7C_TypeScript_%7C_Express_5_%7C_FastAPI_%7C_pgvector-0F172A?style=flat-square&labelColor=1E293B)
-
-A multi-service, AI-powered personal knowledge vault where users store documents and images securely, extract structured content and visual descriptions, run semantic RAG search with citations, and explore an interactive Knowledge Graph.
-
-- **Multi-Format Vault & AI Extraction:** Supports 20+ file types (`PDF`, `DOCX`, `PPTX`, `XLSX`, `CSV`, images, and more) with page/slide/sheet text extraction and **Gemini Vision OCR** plus visual descriptions.
-- **Grounded RAG Chat (`Ask EchoVault`):** Performs 768-dimensional `gemini-embedding-001` vector search via **Supabase `pgvector` HNSW** to return cited answers (`[1]`/`[2]`) and direct private signed-URL file/image retrieval.
-- **Interactive Knowledge Graph:** Extracts entities and relationships into **Supabase** with **React Flow** graph views, search, type filters, neighbor highlighting, and source navigation.
-- **Strict Security & User Isolation:** Enforces PostgreSQL **Row Level Security (`auth.uid()`)** across all user tables with private Supabase Storage and JWT forwarding across Express and FastAPI services.
-
-**Tech Stack:** `React 19` · `TypeScript` · `Vite 6` · `Tailwind CSS v4` · `React Flow` · `Node.js` · `Express 5` · `Python` · `FastAPI` · `Google Gen AI` · `Supabase PostgreSQL` · `pgvector` · `Vercel`
-
----
-
-#### 3. EdgeCloud-NSGA2 — Multi-Objective Edge–Cloud Resource Allocation Platform
-[![GitHub Repo](https://img.shields.io/badge/Source_Code-1E3A8A?style=flat-square&logo=github&logoColor=white)](https://github.com/gandhamsriram/urop_project)
-![Stack](https://img.shields.io/badge/Java_17_%7C_Spring_Boot_%7C_React_%7C_MongoDB-0F172A?style=flat-square&labelColor=1E293B)
-
-A full-stack research platform for multi-objective IoT task scheduling across heterogeneous Edge and Cloud nodes using **Standard NSGA-II** and **Enhanced Change-Aware NSGA-II (CA-NSGA-II)** with live smartphone sensor ingestion over HTTPS.
-
-- **Multi-Objective Optimization Engine (Java):** Simultaneously optimizes **latency, energy consumption, monetary cost, and resource utilization** with Knee-Point selection, change detection, diversity monitoring, and feasibility repair.
-- **Algorithmic Benchmarking:** Compares **NSGA-II**, **CA-NSGA-II**, and baseline schedulers (**Random**, **Round Robin**, **Weighted Sum**) using **Hypervolume (HV)**, **IGD**, and **Spacing** metrics across LOW (50), MEDIUM (500), and HIGH (5,000) task workloads.
-- **Live Mobile Sensor Ingestion (HTTPS):** Streams real-time accelerometer, gyroscope, and GPS-triggered IoT tasks from Android smartphones over HTTPS (`port 8443`) with device registration and heartbeats.
-- **Real-Time Analytics Dashboard:** Interactive `Recharts` visualizations for node management, synthetic/CSV workload uploads, live simulation, and enhanced algorithm comparisons.
-
-**Tech Stack:** `Java 17` · `Spring Boot 3.2.5` · `Embedded Tomcat` · `MongoDB` · `React` · `Vite 8` · `Tailwind CSS 4` · `Recharts` · `Axios`
-
----
-
-### Additional Featured Projects
-
-<table>
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h4>4. HostelEase — Room Booking &amp; Management Platform</h4>
-      <p>Full-stack hostel administration platform for real-time bed booking, payments, refunds, and QR-verified laundry workflows.</p>
-      <ul>
-        <li>Separate role-based Student &amp; Admin portals with protected routes</li>
-        <li>Live bed availability (2–6 sharing, AC/Non-AC) &amp; booking slot countdowns</li>
-        <li>Integrated checkout, refund tracking &amp; downloadable <b>PDFKit</b> receipts</li>
-        <li>5-stage laundry workflow with QR code &amp; 6-digit PIN verification</li>
-      </ul>
-      <p><b>Stack:</b> React · Vite · Tailwind CSS · Node.js · Express · MongoDB · Socket.IO · JWT · PDFKit</p>
+      <h3>EchoVault</h3>
+      <p><sub>AI-Powered Personal Knowledge Management Platform</sub></p>
       <p>
-        <a href="https://github.com/gandhamsriram/hbs"><img src="https://img.shields.io/badge/Code-1E3A8A?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
-        <a href="https://hostelease-app.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-0284C7?style=flat-square&logo=vercel&logoColor=white" alt="Live" /></a>
+        <img src="https://img.shields.io/badge/React_19-0F172A?style=flat-square&logo=react&logoColor=60A5FA" alt="React 19" />
+        <img src="https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=38BDF8" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Express_5-0F172A?style=flat-square&logo=express&logoColor=60A5FA" alt="Express 5" />
+        <img src="https://img.shields.io/badge/FastAPI-0F172A?style=flat-square&logo=fastapi&logoColor=38BDF8" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/Supabase_pgvector-0F172A?style=flat-square&logo=supabase&logoColor=60A5FA" alt="Supabase pgvector" />
+      </p>
+      <p>A multi-service, AI-powered personal knowledge vault for securely storing documents and images, extracting structured content and visual descriptions, running semantic RAG search with citations, and exploring an interactive Knowledge Graph.</p>
+      <ul>
+        <li><b>Multi-Format Vault &amp; Extraction:</b> Supports 20+ file types with page/slide/sheet text extraction and Gemini Vision OCR plus visual descriptions.</li>
+        <li><b>Grounded RAG Chat (<i>Ask EchoVault</i>):</b> 768-dim <code>gemini-embedding-001</code> vector search via Supabase <code>pgvector</code> HNSW with cited answers and signed-URL file/image retrieval.</li>
+        <li><b>Interactive Knowledge Graph:</b> Entity &amp; relationship extraction rendered in React Flow with search, filters, and neighbor highlighting.</li>
+        <li><b>Strict Security &amp; Isolation:</b> PostgreSQL Row Level Security (<code>auth.uid()</code>), private storage, and JWT forwarding across Express &amp; FastAPI.</li>
+      </ul>
+      <p>
+        <a href="https://github.com/gandhamsriram/echovault"><img src="https://img.shields.io/badge/Source_Code-1E3A8A?style=for-the-badge&logo=github&logoColor=white" alt="EchoVault Source Code" /></a>
+        <a href="https://echovault-frontend-delta.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-0284C7?style=for-the-badge&logo=vercel&logoColor=white" alt="EchoVault Live Demo" /></a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4>5. ExpenseTracker — Personal Finance Management App</h4>
-      <p>Modern personal finance web application for tracking income, expenses, monthly budgets, savings goals, and recurring bills.</p>
-      <ul>
-        <li>JWT-authenticated per-user dashboards with interactive <b>Recharts</b> analytics</li>
-        <li>Monthly budgets with warning/over-budget alerts &amp; savings goal tracking</li>
-        <li>Recurring transactions, upcoming bills, subscriptions &amp; calendar view</li>
-        <li>Dark/light mode, multi-currency (INR/USD/EUR/GBP) &amp; CSV/PDF export</li>
-      </ul>
-      <p><b>Stack:</b> React · Vite · Tailwind CSS · Recharts · Node.js · Express · MongoDB Atlas · JWT</p>
+      <h3>HostelEase</h3>
+      <p><sub>Full-Stack Room Booking &amp; Management Platform</sub></p>
       <p>
-        <a href="https://github.com/gandhamsriram/Expensetracker"><img src="https://img.shields.io/badge/Code-1E3A8A?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
-        <a href="https://expense-tracker-frontend-phi-sooty.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-0284C7?style=flat-square&logo=vercel&logoColor=white" alt="Live" /></a>
+        <img src="https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=60A5FA" alt="React" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
+        <img src="https://img.shields.io/badge/Node.js-0F172A?style=flat-square&logo=nodedotjs&logoColor=60A5FA" alt="Node.js" />
+        <img src="https://img.shields.io/badge/MongoDB-0F172A?style=flat-square&logo=mongodb&logoColor=38BDF8" alt="MongoDB" />
+        <img src="https://img.shields.io/badge/Socket.IO-0F172A?style=flat-square&logo=socketdotio&logoColor=60A5FA" alt="Socket.IO" />
+      </p>
+      <p>A full-stack hostel administration platform built for real-time room allocations, student bookings, payments, refunds, complaints, announcements, and QR-verified laundry workflows.</p>
+      <ul>
+        <li><b>Student &amp; Admin Portals:</b> Role-based authentication and protected routes with dedicated dashboards for students and administrators.</li>
+        <li><b>Real-Time Room Booking:</b> Single and bulk room management (2–6 sharing, AC/Non-AC), live availability, bed selection, and slot countdowns.</li>
+        <li><b>Payments &amp; PDF Receipts:</b> Integrated checkout, optional laundry subscription, refund status tracking, and downloadable <b>PDFKit</b> receipts.</li>
+        <li><b>Laundry QR Verification:</b> 5-stage admin workflow with QR code and 6-digit PIN verification for secure collection tracking.</li>
+      </ul>
+      <p>
+        <a href="https://github.com/gandhamsriram/hbs"><img src="https://img.shields.io/badge/Source_Code-1E3A8A?style=for-the-badge&logo=github&logoColor=white" alt="HostelEase Source Code" /></a>
+        <a href="https://hostelease-app.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-0284C7?style=for-the-badge&logo=vercel&logoColor=white" alt="HostelEase Live Demo" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🚀 Additional Featured Projects
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h4>RiderGuard</h4>
+      <p>Smart two-wheeler rider safety telemetry platform with hybrid ML scoring (Random Forest &amp; Isolation Forest), live WebSocket monitoring, Leaflet GPS risk-zone clustering, and PDF reports.</p>
+      <p>
+        <img src="https://img.shields.io/badge/FastAPI-0F172A?style=flat-square&logo=fastapi&logoColor=38BDF8" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/React_19-0F172A?style=flat-square&logo=react&logoColor=60A5FA" alt="React 19" />
+        <img src="https://img.shields.io/badge/Scikit--learn-0F172A?style=flat-square&logo=scikitlearn&logoColor=38BDF8" alt="Scikit-learn" />
+        <img src="https://img.shields.io/badge/SQLite-0F172A?style=flat-square&logo=sqlite&logoColor=60A5FA" alt="SQLite" />
+      </p>
+      <p>
+        <a href="https://github.com/gandhamsriram/riderguard"><img src="https://img.shields.io/badge/Code-1E3A8A?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>EdgeCloud-NSGA2</h4>
+      <p>Multi-objective IoT task scheduling platform using Standard NSGA-II and enhanced CA-NSGA-II (HV, IGD, Spacing metrics) with live Android HTTPS sensor ingestion.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Java_17-0F172A?style=flat-square&logo=openjdk&logoColor=60A5FA" alt="Java 17" />
+        <img src="https://img.shields.io/badge/Spring_Boot-0F172A?style=flat-square&logo=springboot&logoColor=38BDF8" alt="Spring Boot" />
+        <img src="https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=60A5FA" alt="React" />
+        <img src="https://img.shields.io/badge/MongoDB-0F172A?style=flat-square&logo=mongodb&logoColor=38BDF8" alt="MongoDB" />
+      </p>
+      <p>
+        <a href="https://github.com/gandhamsriram/urop_project"><img src="https://img.shields.io/badge/Code-1E3A8A?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>6. Obsidian Terminal — Stock Trading Simulation</h4>
-      <p>Real-time stock trading simulation platform featuring 129 simulated Nifty-200 stocks, algorithmic bots, and a competitive leaderboard.</p>
-      <ul>
-        <li>Dynamic 2-second live market feeds via <b>Socket.IO</b> (REST polling on Vercel)</li>
-        <li>Pre-seeded algorithmic trading bots simulating realistic market liquidity</li>
-        <li>Unified trading terminal with live charts, orders &amp; portfolio tracking</li>
-        <li>Security-question password recovery with bcrypt &amp; session invalidation</li>
-      </ul>
-      <p><b>Stack:</b> React · Vite · Tailwind CSS · Zustand · Recharts · Node.js · Express · Socket.IO · MongoDB</p>
+      <h4>ExpenseTracker</h4>
+      <p>Personal finance web app with JWT auth, Recharts analytics, monthly budget alerts, savings goals, recurring bills, multi-currency display, and CSV/PDF export.</p>
       <p>
-        <a href="https://github.com/gandhamsriram/stock-simulation"><img src="https://img.shields.io/badge/Code-1E3A8A?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
-        <a href="https://obsidian-terminal-dun.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-0284C7?style=flat-square&logo=vercel&logoColor=white" alt="Live" /></a>
+        <img src="https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=60A5FA" alt="React" />
+        <img src="https://img.shields.io/badge/Node.js-0F172A?style=flat-square&logo=nodedotjs&logoColor=38BDF8" alt="Node.js" />
+        <img src="https://img.shields.io/badge/Express-0F172A?style=flat-square&logo=express&logoColor=60A5FA" alt="Express" />
+        <img src="https://img.shields.io/badge/MongoDB-0F172A?style=flat-square&logo=mongodb&logoColor=38BDF8" alt="MongoDB" />
+      </p>
+      <p>
+        <a href="https://github.com/gandhamsriram/Expensetracker"><img src="https://img.shields.io/badge/Code-1E3A8A?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+        <a href="https://expense-tracker-frontend-phi-sooty.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-0284C7?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4>7. AI-Powered Cloud Chatbot (AWS &amp; Hugging Face)</h4>
-      <p>Serverless cloud chatbot interface (<i>ChatCloud AI</i>) built to deliver real-time conversational responses over AWS cloud infrastructure.</p>
-      <ul>
-        <li>Connects directly to <b>Amazon Lex Runtime V2</b> via AWS SDK for JavaScript</li>
-        <li>Uses <b>Amazon Cognito Identity Pools</b> for client-side session authentication</li>
-        <li>Serverless backend architecture with <b>AWS Lambda</b> &amp; <b>Hugging Face</b></li>
-        <li>Responsive chat UI with live typing indicator &amp; keyboard submission</li>
-      </ul>
-      <p><b>Stack:</b> HTML5 · CSS3 · JavaScript · AWS SDK · Amazon Lex V2 · AWS Cognito · AWS Lambda · Hugging Face</p>
+      <h4>Stock Simulation (Obsidian Terminal)</h4>
+      <p>Real-time trading simulation featuring 129 Nifty-200 stocks, 2-second Socket.IO price feeds, algorithmic trading bots, portfolio terminal, and leaderboard.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=60A5FA" alt="React" />
+        <img src="https://img.shields.io/badge/Zustand-0F172A?style=flat-square&logo=react&logoColor=38BDF8" alt="Zustand" />
+        <img src="https://img.shields.io/badge/Socket.IO-0F172A?style=flat-square&logo=socketdotio&logoColor=60A5FA" alt="Socket.IO" />
+        <img src="https://img.shields.io/badge/MongoDB-0F172A?style=flat-square&logo=mongodb&logoColor=38BDF8" alt="MongoDB" />
+      </p>
+      <p>
+        <a href="https://github.com/gandhamsriram/stock-simulation"><img src="https://img.shields.io/badge/Code-1E3A8A?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+        <a href="https://obsidian-terminal-dun.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-0284C7?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>AI-Powered Cloud Chatbot Using AWS and Hugging Face</h4>
+      <p>Serverless cloud chatbot interface (<i>ChatCloud AI</i>) integrating Amazon Lex Runtime V2, Cognito Identity Pools, AWS Lambda, and Hugging Face.</p>
+      <p>
+        <img src="https://img.shields.io/badge/AWS_Lex-0F172A?style=flat-square&logo=amazonwebservices&logoColor=60A5FA" alt="AWS Lex" />
+        <img src="https://img.shields.io/badge/AWS_Lambda-0F172A?style=flat-square&logo=awslambda&logoColor=38BDF8" alt="AWS Lambda" />
+        <img src="https://img.shields.io/badge/Hugging_Face-0F172A?style=flat-square&logo=huggingface&logoColor=60A5FA" alt="Hugging Face" />
+        <img src="https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=38BDF8" alt="JavaScript" />
+      </p>
       <p>
         <a href="https://github.com/gandhamsriram/cloud-project"><img src="https://img.shields.io/badge/Code-1E3A8A?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
       </p>
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h4>8. Loan Prediction System Using Machine Learning</h4>
-      <p>End-to-end classification pipeline that predicts loan approval eligibility (<code>Loan_Status</code>) from 12 applicant financial and demographic features.</p>
-      <ul>
-        <li>Leakage-free <code>scikit-learn</code> preprocessing with <code>ColumnTransformer</code> (median/mode imputation, <code>StandardScaler</code>, <code>OneHotEncoder</code>)</li>
-        <li>Trains and compares 5 models: <b>Decision Tree</b>, <b>Random Forest</b>, <b>Logistic Regression</b>, <b>SVM (RBF)</b>, and <b>KNN</b> on an 80/20 stratified split</li>
-        <li>Evaluates models using Accuracy, Precision, Recall, F1-score, Confusion Matrix, and ROC-AUC curves</li>
-        <li>Generates comparative ROC plots, top-20 Random Forest feature importances, and Decision Tree visualizations</li>
-      </ul>
-      <p><b>Stack:</b> Python · Pandas · NumPy · Scikit-learn · Matplotlib · Seaborn</p>
+    <td width="50%" valign="top">
+      <h4>Loan Prediction System</h4>
+      <p>ML classification pipeline comparing Decision Tree, Random Forest, Logistic Regression, SVM, and KNN with preprocessing pipelines and ROC-AUC evaluation.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=60A5FA" alt="Python" />
+        <img src="https://img.shields.io/badge/Scikit--learn-0F172A?style=flat-square&logo=scikitlearn&logoColor=38BDF8" alt="Scikit-learn" />
+        <img src="https://img.shields.io/badge/Pandas-0F172A?style=flat-square&logo=pandas&logoColor=60A5FA" alt="Pandas" />
+        <img src="https://img.shields.io/badge/Matplotlib-0F172A?style=flat-square&logo=python&logoColor=38BDF8" alt="Matplotlib" />
+      </p>
       <p>
         <a href="https://github.com/gandhamsriram/Loanpredictionsystem"><img src="https://img.shields.io/badge/Code-1E3A8A?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
       </p>
