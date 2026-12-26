@@ -43,32 +43,19 @@ Currently   : Building scalable AI-integrated web platforms & optimization tools
 
 ## Internship Experience
 
-### KnowledgeGPT — Summer Internship Project
-
-> **Role:** Summer Internship Project · **Focus:** AI SaaS Learning Workspace  
-> **Links:** [GitHub Repository](https://github.com/gandhamsriram/KnowledgeGPT) · [Live Demo](https://knowledgegpt49.streamlit.app/)
-
-Built **KnowledgeGPT**, a modern light-themed AI SaaS learning workspace uniting conversational AI, study tools, local NLP summarization, responsible AI safety checks, and cloud-synced history inside a single interface.
-
-- **Multi-Turn AI Chat & Flashcards:** Implemented a conversational learning assistant and an interactive 10-card Q&A flashcard maker with Previous/Next navigation powered by **Google Gemini (`gemini-3.5-flash-lite`)**.
-- **Local Text Summarization:** Integrated Hugging Face Transformers (`Falconsai/text_summarization`, PyTorch CPU) to condense notes and articles directly without external summarization APIs.
-- **Responsible AI Safety Analysis:** Added transparent keyword-based safety evaluation with interactive `matplotlib` donut-chart visualization and session feedback summaries.
-- **Secure Authentication & Cloud Persistence:** Built user-scoped **Firebase Authentication** (`pyrebase4`) with live password strength validation and password reset, storing user profiles in **Firebase Realtime Database** and named chat histories in **Cloud Firestore** (`firebase-admin`).
-
-**Tech Stack:** `Python` · `Streamlit` · `Google Gemini API` · `Hugging Face Transformers` · `PyTorch` · `Firebase Auth` · `Cloud Firestore` · `Realtime Database` · `Matplotlib`
-
----
-
 ### Edubot Tech — Generative AI & Prompt Engineering Intern
 
-> **Duration:** 8 Weeks · **Mode:** Remote
+> **Duration:** 8 Weeks · **Mode:** Remote · **Project:** KnowledgeGPT  
+> **Links:** [GitHub Repository](https://github.com/gandhamsriram/KnowledgeGPT) · [Live Demo](https://knowledgegpt49.streamlit.app/)
 
-- Developed **EduGenAI** using **Streamlit**, **Google Gemini API**, and **Firebase** for personalized student learning.
-- Implemented **AI-powered quizzes, flashcards, summaries, and educational explanations** along with academic content generation and doubt-resolution modules.
-- Integrated **Firebase Authentication** for secure user access and session handling.
-- Designed, refined, and validated prompts to optimize AI-generated response relevance, accuracy, and reliability.
+Developed **KnowledgeGPT**, a modern light-themed AI SaaS learning workspace uniting conversational AI, study tools, local NLP summarization, responsible AI safety checks, and cloud-synced history inside a single interface (including EduGenAI academic learning workflows).
 
-**Tech Stack:** `Python` · `Streamlit` · `Google Gemini API` · `Firebase` · `Prompt Engineering`
+- **Multi-Turn AI Chat, Quizzes & Flashcards:** Implemented a conversational learning assistant, AI-powered quizzes, educational explanations, and an interactive 10-card Q&A flashcard maker with Previous/Next navigation powered by **Google Gemini (`gemini-3.5-flash-lite`)**.
+- **Local Text Summarization:** Integrated Hugging Face Transformers (`Falconsai/text_summarization`, PyTorch CPU) to condense notes and articles directly without external summarization APIs.
+- **Responsible AI Safety Analysis & Prompt Optimization:** Designed, refined, and validated prompts to optimize AI-generated response relevance, accuracy, and reliability; added transparent keyword-based safety evaluation with interactive `matplotlib` donut-chart visualization and session feedback summaries.
+- **Secure Authentication & Cloud Persistence:** Built user-scoped **Firebase Authentication** (`pyrebase4`) with live password strength validation and password reset, storing user profiles in **Firebase Realtime Database** and named chat histories in **Cloud Firestore** (`firebase-admin`).
+
+**Tech Stack:** `Python` · `Streamlit` · `Google Gemini API` · `Hugging Face Transformers` · `PyTorch` · `Firebase Auth` · `Cloud Firestore` · `Realtime Database` · `Matplotlib` · `Prompt Engineering`
 
 ---
 
