@@ -1,20 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1E3A8A,100:0F172A&height=200&section=header&text=SriRam%20Gandham&fontSize=54&fontColor=F8FAFC&fontAlignY=45&animation=fadeIn" width="100%" alt="SriRam Gandham Banner" />
-
-<!-- Quick Social & Contact Links -->
-<p align="center">
-  <a href="https://github.com/gandhamsriram">
-    <img src="https://img.shields.io/badge/GitHub-0B1120?style=for-the-badge&logo=github&logoColor=60A5FA" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/gandham-sriram-1b7789291/">
-    <img src="https://img.shields.io/badge/LinkedIn-0B1120?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
-  </a>
-  <a href="mailto:gandhamsriramguptha@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0B1120?style=for-the-badge&logo=gmail&logoColor=60A5FA" alt="Email" />
-  </a>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:38BDF8&height=200&section=header&text=SriRam%20Gandham&fontSize=54&fontColor=FFFFFF&fontAlignY=45&animation=fadeIn" width="100%" alt="SriRam Gandham Banner" />
 
 </div>
 
