@@ -11,7 +11,7 @@
 
 I am **SriRam Gandham**, a **B.Tech Computer Science and Engineering** student at **SRM University, Andhra Pradesh** (Class of **2027** | **CGPA: 9.1/10**), specializing in **Distributed & Cloud Computing**.
 
-As a **Full Stack Developer**, I am actively building and improving real-world full-stack applications—from responsive web interfaces and scalable backend APIs to AI-powered workflows and cloud-deployed systems. My core interests span **Artificial Intelligence**, **Full Stack Development**, **Backend Engineering**, and **Cloud Technologies**.
+As a **Full Stack Developer**, I am actively building and improving real-world full-stack applications—from responsive web interfaces and scalable backend APIs to AI-powered workflows and cloud-deployed systems. My core interests span **Artificial Intelligence**, **Full Stack Development**, and **Cloud Computing**.
 
 ```text
 Education   : B.Tech in Computer Science & Engineering, SRM University AP (2023 – 2027)
